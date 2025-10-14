@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SistemasMultasDAL.ConexionDAL" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAAAAAAAAAAAgAIAQAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>ConexionDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasDAL.MultaDAL" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAAgACAAAAAAAAIAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>MultaDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasDAL.PagoDAL" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAAgACAAAAAAAAIAAAAAAAAAAIEAAAgE=</HashCode>
+      <FileName>PagoDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasDAL.VehiculoDAL" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAQgACAAAAAAAAIAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>VehiculoDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasDAL.MotivoDAL" Collapsed="true">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAQAAAgACAAAAAAAAIAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>MotivoDAL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

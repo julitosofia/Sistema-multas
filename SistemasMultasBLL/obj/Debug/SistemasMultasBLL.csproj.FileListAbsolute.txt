@@ -1,0 +1,11 @@
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasBLL.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasBLL.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasBE.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasDAL.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasBE.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\bin\Debug\SistemasMultasDAL.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\obj\Debug\SistemasMultasBLL.csproj.AssemblyReference.cache
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\obj\Debug\SistemasMultasBLL.csproj.CoreCompileInputs.cache
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\obj\Debug\Sistemas.1559477C.Up2Date
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\obj\Debug\SistemasMultasBLL.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBLL\obj\Debug\SistemasMultasBLL.pdb

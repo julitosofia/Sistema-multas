@@ -1,0 +1,21 @@
+USE Multas
+GO
+
+CREATE TABLE Vehiculo (
+	NroVehiculo INT PRIMARY KEY NOT NULL,
+	NombreConductor NVARCHAR(50) NOT NULL,
+	TipoVehiculo NVARCHAR(50) NOT NULL,
+	Patente INT NOT NULL
+);
+
+CREATE TABLE Motivo (
+	IdMotivo INT PRIMARY KEY NOT NULL,
+	Descripcion NVARCHAR(50) NOT NULL,
+	Valor DECIMAL(10,2) NOT NULL
+);
+
+CREATE TABLE Multa (
+	IdMulta INT PRIMARY KEY NOT NULL,
+	Descripcion NVARCHAR(50) NOT NULL,
+	PrecioMulta DECIMAL(10,2) NOT NULL
+);

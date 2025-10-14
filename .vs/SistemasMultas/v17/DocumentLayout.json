@@ -1,0 +1,525 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ejercicios\\SistemasMultas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmpago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmmulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\multabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\multabe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\multabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\multabll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\multadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\multadal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\pagobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\pagobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmmotivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmmotivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmmotivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmmotivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmvehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmvehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultas\\frmvehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF0B1D97-DCA1-4E1D-AEFC-142FFAE2D678}|SistemasMultas\\SistemasMultas.csproj|solutionrelative:sistemasmultas\\frmvehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\vehiculobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\vehiculobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\motivobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\motivobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\vehiculodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\vehiculodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\pagodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\pagodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\motivodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\motivodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\pagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\pagobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\classdiagram1.cd||{59B0B277-7DDF-4E36-A3ED-02DAC5B9E2FA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\vehiculobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\vehiculobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\motivobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\motivobe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4867B35C-F8F8-4D30-A053-D63477EC899D}|SistemasMultasBLL\\SistemasMultasBLL.csproj|solutionrelative:sistemasmultasbll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasdal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3499D9-9234-45FA-A4E3-D6533E564466}|SistemasMultasDAL\\SistemasMultasDAL.csproj|solutionrelative:sistemasmultasdal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|d:\\ejercicios\\sistemasmultas\\sistemasmultasbe\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3F6D9EC-472A-4BC3-8B6F-50ED8871CACD}|SistemasMultasBE\\SistemasMultasBE.csproj|solutionrelative:sistemasmultasbe\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMulta.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMulta.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmMulta.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMulta.cs",
+              "RelativeToolTip": "SistemasMultas\\FrmMulta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:04:12.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPago.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmPago.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmPago.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmPago.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\FrmPago.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:00:43.775Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPago.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmPago.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmPago.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmPago.cs",
+              "RelativeToolTip": "SistemasMultas\\FrmPago.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:21:37.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmMulta.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMulta.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmMulta.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMulta.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\FrmMulta.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:00:58.856Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MultaBE.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\MultaBE.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\MultaBE.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\MultaBE.cs",
+              "RelativeToolTip": "SistemasMultasBE\\MultaBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:29:52.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MultaBLL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\MultaBLL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\MultaBLL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\MultaBLL.cs",
+              "RelativeToolTip": "SistemasMultasBLL\\MultaBLL.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:48:07.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MultaDAL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\MultaDAL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\MultaDAL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\MultaDAL.cs",
+              "RelativeToolTip": "SistemasMultasDAL\\MultaDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:50:25.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\Form1.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\Form1.cs",
+              "RelativeToolTip": "SistemasMultas\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:31:02.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmReporte.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmReporte.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmReporte.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmReporte.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\FrmReporte.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:34:44.382Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\Form1.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\Form1.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:26:22.346Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmReporte.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmReporte.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmReporte.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmReporte.cs",
+              "RelativeToolTip": "SistemasMultas\\FrmReporte.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwB4AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:36:42.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PagoBLL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\PagoBLL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\PagoBLL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\PagoBLL.cs",
+              "RelativeToolTip": "SistemasMultasBLL\\PagoBLL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxkAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:53:39.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmMotivo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMotivo.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmMotivo.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMotivo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\FrmMotivo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:00:31.281Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmMotivo.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMotivo.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmMotivo.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmMotivo.cs",
+              "RelativeToolTip": "SistemasMultas\\FrmMotivo.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwFwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T21:12:23.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmVehiculo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmVehiculo.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmVehiculo.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmVehiculo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "SistemasMultas\\FrmVehiculo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:01:17.841Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmVehiculo.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmVehiculo.cs",
+              "RelativeDocumentMoniker": "SistemasMultas\\FrmVehiculo.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultas\\FrmVehiculo.cs",
+              "RelativeToolTip": "SistemasMultas\\FrmVehiculo.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T20:53:12.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VehiculoBLL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\VehiculoBLL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\VehiculoBLL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\VehiculoBLL.cs",
+              "RelativeToolTip": "SistemasMultasBLL\\VehiculoBLL.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCIAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:50:22.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MotivoBLL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\MotivoBLL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\MotivoBLL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\MotivoBLL.cs",
+              "RelativeToolTip": "SistemasMultasBLL\\MotivoBLL.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwCEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:44:44.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\ClassDiagram1.cd",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\ClassDiagram1.cd",
+              "RelativeToolTip": "SistemasMultasBLL\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-10-14T19:16:46.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PagoDAL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\PagoDAL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\PagoDAL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\PagoDAL.cs",
+              "RelativeToolTip": "SistemasMultasDAL\\PagoDAL.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T19:02:00.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "VehiculoDAL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\VehiculoDAL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\VehiculoDAL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\VehiculoDAL.cs",
+              "RelativeToolTip": "SistemasMultasDAL\\VehiculoDAL.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAwEYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:55:20.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MotivoDAL.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\MotivoDAL.cs",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\MotivoDAL.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\MotivoDAL.cs",
+              "RelativeToolTip": "SistemasMultasDAL\\MotivoDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:41:43.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\ClassDiagram1.cd",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\ClassDiagram1.cd",
+              "RelativeToolTip": "SistemasMultasDAL\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-10-14T18:33:58.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PagoBE.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\PagoBE.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\PagoBE.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\PagoBE.cs",
+              "RelativeToolTip": "SistemasMultasBE\\PagoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:31:21.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VehiculoBE.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\VehiculoBE.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\VehiculoBE.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\VehiculoBE.cs",
+              "RelativeToolTip": "SistemasMultasBE\\VehiculoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:30:36.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MotivoBE.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\MotivoBE.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\MotivoBE.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\MotivoBE.cs",
+              "RelativeToolTip": "SistemasMultasBE\\MotivoBE.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:29:20.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClassDiagram1.cd",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\ClassDiagram1.cd",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\ClassDiagram1.cd",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\ClassDiagram1.cd",
+              "RelativeToolTip": "SistemasMultasBE\\ClassDiagram1.cd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000463|",
+              "WhenOpened": "2025-10-14T18:27:42.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBLL\\Class1.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBLL\\Class1.cs",
+              "RelativeToolTip": "SistemasMultasBLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:27:24.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemasMultasDAL\\Class1.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasDAL\\Class1.cs",
+              "RelativeToolTip": "SistemasMultasDAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:27:12.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemasMultasBE\\Class1.cs",
+              "ToolTip": "D:\\ejercicios\\SistemasMultas\\SistemasMultasBE\\Class1.cs",
+              "RelativeToolTip": "SistemasMultasBE\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T18:26:55.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

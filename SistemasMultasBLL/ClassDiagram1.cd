@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SistemasMultasBLL.MotivoBLL" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAQAAAgACAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>MotivoBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasBLL.MultaBLL" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAQAAAgACAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>MultaBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasBLL.PagoBLL" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAQAAAgACAAAAAAAAAAAAAAAAAAAIEAAAgQ=</HashCode>
+      <FileName>PagoBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SistemasMultasBLL.VehiculoBLL" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAAAQAAQgACAAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>VehiculoBLL.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

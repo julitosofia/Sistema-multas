@@ -1,0 +1,9 @@
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\bin\Debug\SistemasMultasDAL.dll
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\bin\Debug\SistemasMultasDAL.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\bin\Debug\SistemasMultasBE.dll
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\bin\Debug\SistemasMultasBE.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\obj\Debug\SistemasMultasDAL.csproj.AssemblyReference.cache
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\obj\Debug\SistemasMultasDAL.csproj.CoreCompileInputs.cache
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\obj\Debug\Sistemas.DE080B32.Up2Date
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\obj\Debug\SistemasMultasDAL.dll
+D:\ejercicios\SistemasMultas\SistemasMultasDAL\obj\Debug\SistemasMultasDAL.pdb

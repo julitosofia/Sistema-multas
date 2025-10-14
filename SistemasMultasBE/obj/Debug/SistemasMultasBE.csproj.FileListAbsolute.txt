@@ -1,0 +1,6 @@
+D:\ejercicios\SistemasMultas\SistemasMultasBE\bin\Debug\SistemasMultasBE.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBE\bin\Debug\SistemasMultasBE.pdb
+D:\ejercicios\SistemasMultas\SistemasMultasBE\obj\Debug\SistemasMultasBE.csproj.AssemblyReference.cache
+D:\ejercicios\SistemasMultas\SistemasMultasBE\obj\Debug\SistemasMultasBE.csproj.CoreCompileInputs.cache
+D:\ejercicios\SistemasMultas\SistemasMultasBE\obj\Debug\SistemasMultasBE.dll
+D:\ejercicios\SistemasMultas\SistemasMultasBE\obj\Debug\SistemasMultasBE.pdb
